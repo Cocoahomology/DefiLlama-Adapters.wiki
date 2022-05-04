@@ -36,12 +36,13 @@
 ### Included in Adapter
 
 // any bridgeOnETH contracts are not used and are just for info purposes
-ethereum: {
-  issued: ["0xdAC17F958D2ee523a2206206994597C13D831ec7"],
-  nativeFromBSC: ["0xDe60aDfDdAAbaAAC3dAFa57B26AcC91Cb63728c4"], // wormhole
-  nativeFromSol: ["0x1CDD2EaB61112697626F7b4bB0e23Da4FeBF7B7C"], // wormhole
-  unreleased: ["0x5754284f345afc66a98fbb0a0afe71e0f007b949"], // api claims slightly less than this
-},
+
+ethereum:  
+issued: ["0xdAC17F958D2ee523a2206206994597C13D831ec7"],
+nativeFromBSC: ["0xDe60aDfDdAAbaAAC3dAFa57B26AcC91Cb63728c4"], // wormhole  
+nativeFromSol: ["0x1CDD2EaB61112697626F7b4bB0e23Da4FeBF7B7C"], // wormhole  
+unreleased: ["0x5754284f345afc66a98fbb0a0afe71e0f007b949"], // api claims slightly less than this  
+
 polygon: {
   bridgeOnETH: ["0x40ec5B33f54e0E8A33A975908C5BA1c14e5BbbDf"],
   nativeFromETH: [
