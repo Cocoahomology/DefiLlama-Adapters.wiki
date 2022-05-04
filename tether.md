@@ -43,39 +43,39 @@ nativeFromBSC: ["0xDe60aDfDdAAbaAAC3dAFa57B26AcC91Cb63728c4"], // wormhole
 nativeFromSol: ["0x1CDD2EaB61112697626F7b4bB0e23Da4FeBF7B7C"], // wormhole  
 unreleased: ["0x5754284f345afc66a98fbb0a0afe71e0f007b949"], // api claims slightly less than this  
 
-polygon: {
-  bridgeOnETH: ["0x40ec5B33f54e0E8A33A975908C5BA1c14e5BbbDf"],
-  nativeFromETH: [
-    "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
-    "0x9417669fBF23357D2774e9D421307bd5eA1006d2", // wormhole
-  ],
-  nativeFromSol: ["0x3553f861dEc0257baDA9F8Ed268bf0D74e45E89C"], // wormhole
-},
-bsc: {
-  bridgeOnETH: ["0x47ac0Fb4F2D84898e4D9E7b4DaB3C24507a6D503"], // native one can't get balance
-  nativeFromAvax: ["0x2B90E061a517dB2BbD7E39Ef7F733Fd234B494CA"], // wormhole
-  nativeFromETH: ["0x524bC91Dc82d6b90EF29F76A3ECAaBAffFD490Bc"], // wormhole
-  nativeFromSol: ["0x49d5cC521F75e13fa8eb4E89E9D381352C897c96"], // wormhole but the info on this is typo'd???
-},
-avax: {
-  bridgeOnETH: ["0xE78388b4CE79068e89Bf8aA7f218eF6b9AB0e9d0"],
-  nativeFromETH: ["0xc7198437980c041c805a1edcba50c1ce5db95118"],
-  nativeFromSol: ["0xF0FF231e3F1A50F83136717f287ADAB862f89431"], // wormhole
-  nativeFromBSC: ["0xA67BCC0D06d7d13A13A2AE30bF30f1B434f5a28B"], // wormhole
-  issued: ["0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7"],
-  unreleased: ["0x5754284f345afc66a98fbb0a0afe71e0f007b949"],
-},
-solana: {
-  issued: ["Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"],
-  nativeFromETH: [
-    "Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1", // wormhole
-    "Bn113WT6rbdgwrm12UJtnmNqGqZjY4it2WoUQuQopFVn", // allbridge
-  ],
-  nativeFromPolygon: [
-    "5goWRao6a3yNC4d6UjMdQxonkCMvKBwdpubU3qhfcdf1", // wormhole
-    "DNhZkUaxHXYvpxZ7LNnHtss8sQgdAfd1ZYS1fB7LKWUZ", // allbridge
-  ],
-  nativeFromBSC: [
+polygon:  
+bridgeOnETH: ["0x40ec5B33f54e0E8A33A975908C5BA1c14e5BbbDf"],  
+nativeFromETH: [  
+"0xc2132d05d31c914a87c6611c10748aeb04b58e8f",  
+"0x9417669fBF23357D2774e9D421307bd5eA1006d2", // wormhole  
+  ],  
+nativeFromSol: ["0x3553f861dEc0257baDA9F8Ed268bf0D74e45E89C"], // wormhole  
+
+bsc:  
+bridgeOnETH: ["0x47ac0Fb4F2D84898e4D9E7b4DaB3C24507a6D503"], // native one can't get balance  
+nativeFromAvax: ["0x2B90E061a517dB2BbD7E39Ef7F733Fd234B494CA"], // wormhole  
+nativeFromETH: ["0x524bC91Dc82d6b90EF29F76A3ECAaBAffFD490Bc"], // wormhole  
+nativeFromSol: ["0x49d5cC521F75e13fa8eb4E89E9D381352C897c96"], // wormhole but the info on this is typo'd???  
+
+avax:  
+bridgeOnETH: ["0xE78388b4CE79068e89Bf8aA7f218eF6b9AB0e9d0"],  
+nativeFromETH: ["0xc7198437980c041c805a1edcba50c1ce5db95118"],  
+nativeFromSol: ["0xF0FF231e3F1A50F83136717f287ADAB862f89431"], // wormhole  
+nativeFromBSC: ["0xA67BCC0D06d7d13A13A2AE30bF30f1B434f5a28B"], // wormhole  
+issued: ["0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7"],  
+unreleased: ["0x5754284f345afc66a98fbb0a0afe71e0f007b949"],  
+
+solana:  
+issued: ["Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"],  
+nativeFromETH: [  
+"Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1", // wormhole  
+"Bn113WT6rbdgwrm12UJtnmNqGqZjY4it2WoUQuQopFVn", // allbridge  
+],  
+nativeFromPolygon: [  
+"5goWRao6a3yNC4d6UjMdQxonkCMvKBwdpubU3qhfcdf1", // wormhole  
+"DNhZkUaxHXYvpxZ7LNnHtss8sQgdAfd1ZYS1fB7LKWUZ", // allbridge  
+  ],  
+nativeFromBSC: [
     "8qJSyQprMC57TWKaYEmetUR3UUiTP2M3hXdcvFhkZdmv", // wormhole
     "E77cpQ4VncGmcAXX16LHFFzNBEBb2U7Ar7LBmZNfCgwL", // allbridge
   ],
