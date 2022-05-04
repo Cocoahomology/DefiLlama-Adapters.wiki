@@ -4,10 +4,10 @@
 
 ### USD Stablecoins
 
-tether
+[[tether|tether]]
 
-usd-coin
+[[usd-coin|usd-coin]]
 
-terrausd
+[[terrausd|terrausd]]
 
-binance-usd
+[[binance-usd|binance-usd]]
